@@ -1,0 +1,105 @@
+{
+  "weekly_split_rules": {
+    "muscle_gain": {
+      "2": ["Full Body", "Full Body"],
+      "3": ["Push", "Pull", "Legs"],
+      "4": ["Upper", "Lower", "Upper", "Lower"],
+      "5": ["Push", "Pull", "Legs", "Upper", "Lower"],
+      "6": ["Push", "Pull", "Legs", "Push", "Pull", "Legs"]
+    },
+    "fat_loss": {
+      "2": ["Full Body", "Cardio Core"],
+      "3": ["Full Body", "Cardio Core", "Full Body"],
+      "4": ["Upper", "Lower", "Cardio", "Full Body"],
+      "5": ["Push", "Pull", "Legs", "Cardio", "Full Body"],
+      "6": ["Push", "Pull", "Legs", "Cardio", "Upper", "Lower"]
+    }
+  },
+  "workout_templates": {
+    "Push": {
+      "exercises": [
+        { "type": "strength", "category": "chest", "variants": ["Bench Press", "Push-ups"], "tags": ["compound"] },
+        { "type": "strength", "category": "chest", "variants": ["Incline Dumbbell Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "shoulder", "variants": ["Shoulder Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "shoulder", "variants": ["Lateral Raises"], "tags": ["isolation"] },
+        { "type": "strength", "category": "tricep", "variants": ["Tricep Dips", "Pushdowns"], "tags": ["isolation"] },
+        { "type": "strength", "category": "tricep", "variants": ["Overhead Tricep Extension"], "tags": ["isolation"] }
+      ]
+    },
+    "Pull": {
+      "exercises": [
+        { "type": "strength", "category": "vertical_pull", "variants": ["Pull-ups", "Lat Pulldown"], "tags": ["compound"] },
+        { "type": "strength", "category": "horizontal_pull", "variants": ["Barbell Rows", "Dumbbell Rows"], "tags": ["compound"] },
+        { "type": "strength", "category": "rear_delt", "variants": ["Face Pulls"], "tags": ["isolation"] },
+        { "type": "strength", "category": "bicep", "variants": ["Bicep Curls"], "tags": ["isolation"] },
+        { "type": "strength", "category": "bicep", "variants": ["Hammer Curls"], "tags": ["isolation"] },
+        { "type": "strength", "category": "horizontal_pull", "variants": ["Seated Cable Rows", "Resistance Band Rows"], "tags": ["compound"] }
+      ]
+    },
+    "Legs": {
+      "exercises": [
+        { "type": "strength", "category": "quad", "variants": ["Squats"], "tags": ["compound"] },
+        { "type": "strength", "category": "quad", "variants": ["Leg Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "hamstring", "variants": ["Romanian Deadlift", "Deadlifts"], "tags": ["compound"] },
+        { "type": "strength", "category": "glute", "variants": ["Lunges"], "tags": ["compound"] },
+        { "type": "strength", "category": "hamstring", "variants": ["Hamstring Curls", "Leg Curl"], "tags": ["isolation"] },
+        { "type": "strength", "category": "calf", "variants": ["Calf Raises"], "tags": ["isolation"] }
+      ]
+    },
+    "Upper": {
+      "exercises": [
+        { "type": "strength", "category": "chest", "variants": ["Bench Press", "Push-ups"], "tags": ["compound"] },
+        { "type": "strength", "category": "horizontal_pull", "variants": ["Rows", "Dumbbell Rows"], "tags": ["compound"] },
+        { "type": "strength", "category": "shoulder", "variants": ["Shoulder Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "vertical_pull", "variants": ["Pull-ups", "Lat Pulldown"], "tags": ["compound"] },
+        { "type": "strength", "category": "bicep", "variants": ["Bicep Curls"], "tags": ["isolation"] },
+        { "type": "strength", "category": "tricep", "variants": ["Tricep Extensions"], "tags": ["isolation"] }
+      ]
+    },
+    "Lower": {
+      "exercises": [
+        { "type": "strength", "category": "quad", "variants": ["Squats"], "tags": ["compound"] },
+        { "type": "strength", "category": "hamstring", "variants": ["Deadlifts"], "tags": ["compound"] },
+        { "type": "strength", "category": "glute", "variants": ["Lunges"], "tags": ["compound"] },
+        { "type": "strength", "category": "hamstring", "variants": ["Leg Curl"], "tags": ["isolation"] },
+        { "type": "strength", "category": "calf", "variants": ["Calf Raises"], "tags": ["isolation"] },
+        { "type": "strength", "category": "quad", "variants": ["Split Squats"], "tags": ["compound"] }
+      ]
+    },
+    "Full Body": {
+      "exercises": [
+        { "type": "strength", "category": "quad", "variants": ["Squats"], "tags": ["compound"] },
+        { "type": "strength", "category": "chest", "variants": ["Push-ups", "Bench Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "horizontal_pull", "variants": ["Rows", "Pull-ups"], "tags": ["compound"] },
+        { "type": "strength", "category": "shoulder", "variants": ["Shoulder Press"], "tags": ["compound"] },
+        { "type": "strength", "category": "core", "variants": ["Core Plank Abs", "Plank"], "tags": ["isolation"] }
+      ]
+    },
+    "Cardio Core": {
+      "exercises": [
+        { "type": "cardio", "category": "cardio", "variants": ["Running", "Cycling"], "duration": "20-40 min", "tags": ["compound"] },
+        { "type": "cardio", "category": "cardio", "variants": ["Jump Rope"], "duration": "20-40 min", "tags": ["compound"] },
+        { "type": "strength", "category": "core", "variants": ["Plank"], "tags": ["isolation"] },
+        { "type": "strength", "category": "core", "variants": ["Leg Raises"], "tags": ["isolation"] },
+        { "type": "strength", "category": "core", "variants": ["Russian Twists"], "tags": ["isolation"] }
+      ]
+    },
+    "Cardio": {
+      "exercises": [
+        { "type": "cardio", "category": "cardio", "variants": ["Running", "Cycling"], "duration": "20-40 min", "tags": ["compound"] },
+        { "type": "cardio", "category": "cardio", "variants": ["Jump Rope"], "duration": "20-40 min", "tags": ["compound"] },
+        { "type": "strength", "category": "core", "variants": ["Plank"], "tags": ["isolation"] },
+        { "type": "strength", "category": "core", "variants": ["Russian Twists"], "tags": ["isolation"] }
+      ]
+    }
+  },
+  "equipment_variations": {
+    "home": {
+      "Bench Press": "Push-ups",
+      "Seated Cable Rows": "Resistance Band Rows",
+      "Lat Pulldown": "Band Lat Pulldown",
+      "Barbell Rows": "Resistance Band Rows"
+    },
+    "gym": {}
+  }
+}
